@@ -1,0 +1,3 @@
+The Windows System Restore utility will not in any way affect your non-system files like documents, music, video, emails, etc. If you were hoping that Windows System Restore would, in fact, restore or "undelete" any deleted non-system files, try a file recovery program instead.
+
+I didn't know this was a big part of system restore. I had problems with my mac at one point with applications inside of it dealing with music production and had to use their restore for this. it was a hard process and eventually ended up losing a lot of unbacked up files. so i know all too well the dangers of reading this stuff before making big decisions.. i learned the hard way! 
