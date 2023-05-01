@@ -1,1 +1,1 @@
-s
+Windows 10 is still used be a lot of organizations today. There are built in security and virus defense software. updates to both should be checked regularly to maintain the health of the OS and PCs.
