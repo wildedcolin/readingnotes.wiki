@@ -1,0 +1,3 @@
+pfSense was created in 2004 as a fork of the popular m0n0wall project. The main difference between pfSense and m0n0wall is that pfSense is designed mainly to be installed on PCs instead of embedded devices which allows pfSense to offer more flexibility and features.
+
+Pf sense is used to turn an old computer into a router and a firewall. It's an extra line of defense, and a nice way to put old obsolete tech to good use. 
