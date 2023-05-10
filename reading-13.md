@@ -1,0 +1,1 @@
+In the related article virtualization is demonstrated as the backbone of the Amazon cloud. In every instance either a running or stopped VM or a machine image is the in the background making the entire process run smoothly. 
