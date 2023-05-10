@@ -1,0 +1,3 @@
+
+Removing malware is an important part of keeping your PC healthy. Booting in safe mode when malware is affecting your PC can be very helpful. From there you can run scans to figure out what is happening. You just download some scanners if you don't have an app that protects you already. There have been many programs like these we have probably used all our lives. Macaffee, Norton, Malwarebytes, CleanMyMac Etc. 
+Regular scans are mandatory for me. 
